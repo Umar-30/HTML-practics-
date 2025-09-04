@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assingment 7</title>
+</head>
+<body>
+    <h1>Chapter # 7-Froms</h1>
+    <from action="submit-form-">
+       <fieldset>
+        <legend>Your Detail:</legend>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+        <label for="email">E.mail:</label>
+        <input type="text" id="email" name="email"required>
+        </fieldset>
+        <fieldset>
+            <legend>Your Review:</legend>
+            <br>
+            <label for="source">How did you hear about us?</label>
+            <select id="source" name="source">
+                <option value="google">Google</option>
+                <option value="friend">Friend</option>
+                <option value="advertisement">Advertisement</option>
+            </select>
+            <br><br>
+            <label>Would You visit again?</label>
+            <br>
+            <input type="radio" id="yes" name="visit-again" value="yes">
+            <label for="yes">Yes</label>
+            <input type="radio" id="no" name="visit-again" value="no">
+            <label for="no">No</label>
+            <input type="radio" id="maybe" name="visit-again" value="maybe">
+            <label for="maybe">Maybe</label>
+            <br><br>
+            <label for="comment">Comments:</label>
+            <br>
+            <textarea id="Comments" name="Comments" rows="4"
+            cols="40"></textarea>
+            <br><br>
+            <input type="checkbox" id="updates" name="updates">
+            <label for="updates">Sing me up for email updates</label>
+        <br><br>
+        <button type="submit">Submit Review</button>
+        </fieldset>
+    </from>
+</body>
+</html>

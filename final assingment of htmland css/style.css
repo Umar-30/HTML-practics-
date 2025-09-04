@@ -1,0 +1,210 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    width: 100%;
+}
+.header{
+    width: 100%;
+}
+.topHeader{
+    width: 100%;
+    height: 52px;
+    background-color:#212121;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.socialIcon{
+    width: 220px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    gap: 5px;
+}
+.circleIcon{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #303030;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.phoneIcon{
+    width: 550px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+
+}
+.phoneIcon p{
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+    letter-spacing: 1px;
+}
+.phoneIcon .callBtn{
+    margin-left: 10px;
+    padding: 6px 8px;
+    border-radius: 2px;
+    background-color: #a2d84c;
+    border: none;
+    outline: none;
+    font-size:13px;
+    font-weight: 600;
+}
+.navbar{
+    width: 100%;
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+}
+.navbar img{
+    margin-left: 34px;
+    width: 150px;
+}
+.navlist{
+    height: 100%;
+    width: 875px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+}
+.navlist li{
+    list-style: none;
+}
+.navlist li a{
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    color: black;
+}
+.sliderImg{
+    width: 100%;
+    height: 525px;
+}
+/* swiper code */
+.swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+    background-position: center;
+    background-size: cover;
+  }
+
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+  }
+  .imgContent{
+    width: 100%;
+    height: 250px;
+    position: absolute;
+    top: 165px;
+    left: 0;
+  }
+  .imgTopDiv{
+    display: flex;
+    justify-content: space-between;
+  }
+  .leftDiv ,.rightDiv{
+    height: 73px;
+    width: 345px;
+    background-color: #9bca51;
+}
+.imgContent h1{
+    font-size: 60px;
+    color: white;
+}
+.imgBottemDiv{
+    width: 100%;
+    height: 140px;
+    margin-top: 27px;
+    text-align: center;
+}
+.imgBottemDiv pre{
+    font-size: 20px;
+    color: white;
+}
+.btnDiv button{
+    margin-top: 40px;
+    font-size: 18px;
+    padding: 12px 40px;
+    border: none;
+    outline: none;
+    background-color: #febd19;
+    font-weight: 600;
+    border-radius: 6px;
+
+}
+.advantages{
+    width: 100%;
+    height:490px ;
+    border: 2px solid red;
+}
+.adv-Top{
+    width: 100%;
+    height: 130px;
+    border: 2px solid blue;
+    text-align: center;
+}
+.adv-Top h1{
+    font-size: 46px;
+    margin-top: 32px;
+    color: #668e19;
+}
+.sp1{
+    color: black;
+}
+.advantages pre{
+    margin-top: 10px;
+    font-size: 17px;
+    color: #4e4e4e;
+}
+.icon{
+    width: 100%;
+    height: 263px;
+    margin-top: 35px;
+    border: 2px solid black;
+    display: flex;
+    gap: 36px;
+    padding-left: 20px;
+}
+.iconDiv{
+    height: 100%;
+    width: 215px;
+    border: 2px solid red;
+    text-align: center;
+    
+}
+.round{
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background-color:#f2f2f2 ;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.iconH1{
+    font-size: 18px;
+    margin-top: 15px;
+    font-weight: 600;
+}
+.icon p{
+    margin-top: 3px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #cbc7c7;
+}

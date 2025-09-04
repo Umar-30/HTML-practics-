@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panacloud web page</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/css/animations.min.css"
+      integrity="sha512-GKHaATMc7acW6/GDGVyBhKV3rST+5rMjokVip0uTikmZHhdqFWC7fGBaq6+lf+DOS5BIO8eK6NcyBYUBCHUBXA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="topHeader">
+        <div class="socialIcon">
+          <div class="circleIcon">
+            <box-icon name="facebook" type="logo" color="#ffffff"></box-icon>
+          </div>
+          <div class="circleIcon">
+            <box-icon type="logo" name="twitter" color="#ffffff"></box-icon>
+          </div>
+          <div class="circleIcon">
+            <box-icon type="logo" name="gmail" color="#ffffff"></box-icon>
+          </div>
+          <div class="circleIcon">
+            <box-icon name="linkedin" type="logo" color="#ffffff"></box-icon>
+          </div>
+          <div class="circleIcon">
+            <box-icon type="logo" name="youtube" color="#ffffff"></box-icon>
+          </div>
+        </div>
+        <div class="phoneIcon">
+          <box-icon
+            name="phone"
+            type="solid"
+            rotate="270"
+            color="#8ec63f"
+          ></box-icon>
+          <p>+92(304)386-6719</p>
+          <box-icon
+            name="phone"
+            type="solid"
+            rotate="270"
+            color="#8ec63f"
+          ></box-icon>
+          <p>+92(317)011-3001</p>
+          <button class="callBtn">CALL ME BACK</button>
+        </div>
+      </div>
+      <nav class="navbar">
+        <img src="pics/panacloud_logo.png" alt=" panacloud logo" />
+        <ul class="navlist">
+          <li><a href="#">WHY US</a></li>
+          <li><a href="#">ABOUT</a></li>
+          <li><a href="#">SERVICES</a></li>
+          <li><a href="#">PORTFOLIO</a></li>
+          <li><a href="#">PROCESS</a></li>
+          <li><a href="#">REVIEWS</a></li>
+          <li><a href="#">OUR SKILLS</a></li>
+          <li><a href="#">CONTACT US</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="sliderImg">
+      <!-- Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="pics/greenbackground.jpg" width="100%" height="100%" />
+            <div class="imgContent">
+              <div class="imgTopDiv">
+                <div class="leftDiv"></div>
+                <h1>WE ARE EXPERTS</h1>
+                <div class="rightDiv"></div>
+              </div>
+              <div class="imgBottemDiv">
+                <pre>
+Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nesciunt, adipisci
+ Nulla libero est dolorum alias voluptatum aliquam tempore labore.</pre
+                >
+                <div class="btnDiv">
+                  <button>READ MORE</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img src="pics/layout3.PNG" width="100%" height="100%" />
+          </div>
+          <div class="swiper-slide">
+            <img src="pics/taji2.jpg" width="100%" height="100%" />
+          </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+    <div class="advantages">
+      <div class="adv-Top">
+        <h1><span class="sp1">OUR </span>ADVANTAGES</h1>
+        <pre>
+Lorem, ipsum dolor sit amet consectetur adipisicing elit. Atque neque itaque 
+quo eos ab molestias illum dolores ipsam iusto animi!</pre
+        >
+      </div>
+      <div class="icon">
+        <div class="iconDiv">
+          <div class="round">
+            <img src="" alt="" />
+          </div>
+          <h1 class="iconH1">INNOVATION</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde qui
+            quia ratione odio.
+          </p>
+        </div>
+        <div class="iconDiv">
+          <div class="round">
+            <img src="" alt="" />
+          </div>
+          <h1 class="iconH1">QUALITY</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde qui
+            quia ratione odio.
+          </p>
+        </div>
+        <div class="iconDiv">
+          <div class="round">
+            <img src="" alt="" />
+          </div>
+          <h1 class="iconH1">EXPERENCE</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde qui
+            quia ratione odio.
+          </p>
+        </div>
+        <div class="iconDiv">
+          <div class="round">
+            <img src="" alt="" />
+          </div>
+          <h1 class="iconH1">HAPPY CLIENTS</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde qui
+            quia ratione odio.
+          </p>
+        </div>
+        <div class="iconDiv">
+          <div class="round">
+            <img src="" alt="" />
+          </div>
+          <h1 class="iconH1">SUPPORT</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde qui
+            quia ratione odio.
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      spaceBetween: 30,
+      effect: "fade",
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+  </script>
+</html>
